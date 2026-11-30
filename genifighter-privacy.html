@@ -12,36 +12,48 @@
 <body><main>
 <p class="label">SHURA STUDIOS · GENI FIGHTER</p>
 <h1>Geni Fighter Privacy Policy</h1>
-<p>Effective 19 November 2026. Covers <strong>Geni Fighter</strong>, Android package <code>com.shurastudios.genifighter</code>, version 1.0.0 and later versions with the same features.</p>
-<p class="note">Geni Fighter shows rewarded ads through Google AdMob, sells optional in-game gem packs through Google Play, and uses Unity Gaming Services for an anonymous player ID, cloud save, leaderboards, analytics and crash reports. It does not ask for your name, email, contacts, photos, camera, microphone or location.</p>
+<p>Effective 30 November 2026. Covers Geni Fighter, Android package <code>com.shurastudios.genifighter</code>, version 2.4.2 and later versions with the same features. It replaces the policy of 19 November 2026.</p>
+<p class="note">Geni Fighter shows ads through Unity LevelPlay, sells optional gem packs and offers through Google Play, can keep your progress in Google Play Games saved games, and sends anonymous gameplay statistics and crash reports through Google Firebase. It does not ask for your name, email, contacts, photos, camera, microphone or location, and it has no chat or player names.</p>
+
 <h2>Information on your device</h2>
-<p>Your game profile (progress, heroes, gems, energy, purchases credited), a backup copy of it, and your settings (language, volume, graphics quality, notification and review preferences) are stored in app-private storage. The profile is signed to detect tampering. Local "energy full" reminders are scheduled on your device if you allow notifications.</p>
-<h2>Unity Gaming Services</h2>
-<p>The game uses Unity Gaming Services (UGS), operated by Unity Technologies:</p>
+<p>Your progress (stages cleared, stars, ships, wingmen, gear, coins, gems, purchases credited, login days) and your settings (sound, vibration, reduced flashes, your ad choice) are stored in the app's private storage. The save file is signed to detect tampering.</p>
+
+<h2>Google Play Games saved games</h2>
+<p>If you are signed in to Google Play Games on your device, the game signs in to it and stores one saved game with your progress in your Google account, so you can continue on another device. Google handles the sign-in; we never receive your Google password or email. You can sign out of Play Games, and you can delete the saved game from your Google account's Play Games settings. This is processed under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Gameplay statistics and crash reports (Google Firebase)</h2>
+<p>The game uses Firebase Analytics and Firebase Crashlytics, provided by Google, to learn where players get stuck and to fix bugs. They receive:</p>
 <ul>
-<li><strong>Authentication</strong> — the game signs you in anonymously and receives a random player ID. No email or social login is used.</li>
-<li><strong>Cloud Save</strong> — your game profile is stored against that player ID so progress can be restored.</li>
-<li><strong>Leaderboards</strong> — your endless-mode score and the player name you type in are uploaded and shown to other players. Do not use your real name or anything personal as a player name.</li>
-<li><strong>Analytics</strong> — gameplay and purchase events (for example level reached, items bought), device model, OS version and coarse region. Analytics starts only after the consent choice described below allows it.</li>
-<li><strong>Cloud Diagnostics</strong> — crash and error reports with technical device information, so we can fix bugs.</li>
+<li>Gameplay events, for example a stage started or ended (stage, mode, ship used, result, time, hits taken), screens opened, coins and gems earned or spent in the game, Star Vault pulls, ships and wingmen unlocked, rewarded ads offered or watched, ad revenue reported by the ad network, and in-app purchases credited (product and price).</li>
+<li>A random app instance ID created by Firebase, device model, Android version, app version, language, and country or region derived from your IP address.</li>
+<li>Crash and error reports with the technical state of the game at that moment (stage, ship, screen) and a short log of the last screens and battles.</li>
 </ul>
-<p>Unity processes this data under the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>. To delete your UGS data, email us with your leaderboard name and roughly when you last played, and we will delete it.</p>
+<p>We use this data only to improve and balance the game and to fix crashes, never to show you ads. The game tells Firebase your ad choice (below): if you declined personalised ads, Firebase is told not to use the data for advertising. Firebase processes this data under the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a> and the Google Privacy Policy; Google keeps Analytics data for up to 14 months and Crashlytics reports for 90 days.</p>
+
 <h2>Advertising</h2>
-<p>Geni Fighter shows rewarded ads that you choose to watch, served by <strong>Google AdMob</strong>. AdMob may process your device's advertising ID, IP-derived coarse location, device and app information to serve and measure ads, under the <a href="https://policies.google.com/technologies/partner-sites">Google Privacy &amp; Terms</a>. Where required (for example in the EEA and UK) a Google-certified consent form is shown first, and you can change your choice later from the game's settings. You can reset or delete your advertising ID in Android settings.</p>
+<p>Geni Fighter shows ads, including rewarded ads you choose to watch, through Unity LevelPlay (Unity Technologies, including ironSource Ads) and Unity Ads. The first time you open the game it asks whether our ad partners may use your device's advertising ID and app activity to show more relevant ads and to measure them. If you allow it, they may process the advertising ID, IP-derived coarse location, device and app information and ad interactions for that purpose. If you decline, you still see ads, but they are not personalised. You can change your choice at any time in Options → AD PRIVACY, and reset or delete your advertising ID in Android settings. Our partners process this data under the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>.</p>
+
 <h2>Purchases</h2>
-<p>Gem packs, the starter pack and the monthly card are optional consumable purchases through Google Play Billing (via Unity IAP). Google handles payment details; we never receive your card number or Google password. The game receives the purchase token and product information to credit your items once. A Google-hosted check of the purchase token may be used to verify that a purchase is genuine.</p>
+<p>Gem packs, the Starter Pack, the Monthly Card and the no-ads option are optional purchases through Google Play Billing (via Unity IAP). Google handles payment details; we never receive your card number or Google password. The game receives the order and product information, checks Google's signature on the device and credits your items once.</p>
+
 <h2>Other network requests</h2>
-<p>The game downloads its economy configuration from our website and makes a time check against a Google endpoint. These requests contain no personal information beyond the technical data any web request carries (such as your IP address). Google Play In-App Review and In-App Update may be shown through Google Play.</p>
+<p>The game checks the current date with a request to a Google endpoint (for daily rewards). The request carries no personal information beyond the technical data any web request carries, such as your IP address.</p>
+
 <h2>Permissions</h2>
-<p>Internet and network state (online features, ads, purchases), notifications (optional energy reminders), vibration (haptic feedback), billing (Google Play purchases) and the advertising ID (AdMob). Geni Fighter does not request camera, microphone, contacts, photos, storage or location.</p>
+<p>Internet and network state (ads, purchases, saved games, statistics), vibration (haptic feedback, can be turned off in Options), billing (Google Play purchases), and the advertising ID and Android ad services permissions (ads; used for personalisation only if you allow it). Wake lock, foreground service and boot permissions are added by Google's libraries to deliver statistics and crash reports reliably. Geni Fighter does not request camera, microphone, contacts, photos, storage or location.</p>
+
 <h2>Children</h2>
-<p>Geni Fighter is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information (for example in a leaderboard name), contact us and we will remove it.</p>
+<p>Geni Fighter is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child's information has been collected, contact us and we will delete it.</p>
+
 <h2>Retention and your choices</h2>
-<p>Local data stays until you clear the app's storage or uninstall it. Cloud Save, leaderboard and analytics data are kept while your player ID is in use and deleted on request. You can refuse personalised ads in the consent form, and you can ask us for access to or deletion of your data at any time.</p>
+<p>Data on your device stays until you clear the app's storage or uninstall it. Your saved game stays in your Google account until you delete it. Statistics and crash reports are kept by Google for the periods above. You can refuse personalised ads in the game, and you can ask us for access to or deletion of the data we hold about you at any time; uninstalling the game also resets its Firebase app instance ID.</p>
+
 <h2>Support</h2>
 <p>If you email us, we receive your address and what you choose to send, and use it only to answer you.</p>
+
 <h2>Changes</h2>
 <p>If we change this policy we update the effective date above; material changes are announced in the game before they take effect.</p>
+
 <h2>Developer contact</h2>
 <p>Shura Studios<br><a href="mailto:support@shurastudios.com">support@shurastudios.com</a><br><a href="https://shurastudios.com/">Studio website</a> · <a href="https://shurastudios.com/terms">Terms of Service</a></p>
 </main></body></html>
