@@ -31,7 +31,7 @@
   <div class="legal-hero reveal">
     <span class="kicker">Legal</span>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective November 20, 2026 · Applies to Kuro, Tengu, Shura Kids Piano and Shu Sketch</p>
+    <p class="meta">Effective December 1, 2026 · Applies to Kuro, Tengu, Shura Kids Piano and Shu Sketch</p>
     <div class="applies">
       <a href="https://play.google.com/store/apps/details?id=com.shura.studios.kuro.diary" target="_blank" rel="noopener"><img src="assets/app-kuro.png" alt="">Kuro: Private Diary Journal</a>
       <a href="https://play.google.com/store/apps/details?id=com.shura.studios.birds" target="_blank" rel="noopener"><img src="assets/app-tengu.png" alt="">Tengu: Bird ID &amp; Sounds</a>
@@ -91,7 +91,7 @@
         <tr>
           <td><strong>Tengu</strong><br>Bird ID &amp; Sounds</td>
           <td>Photos and audio you submit for identification, sent to the identification services named in §4</td>
-          <td>Google AdMob</td>
+          <td>Unity LevelPlay (ironSource Ads, Unity Ads)</td>
           <td>Firebase Analytics + Crashlytics</td>
           <td>None</td>
         </tr>
@@ -127,13 +127,13 @@
   <h3>Bird identification in Tengu</h3>
   <p>Identification runs on services outside the app, so the media you submit has to be uploaded to be analysed:</p>
   <ul>
-    <li><strong>Photo identification.</strong> The image you capture or pick is sent to an image-recognition endpoint at <code>objectdetector.aitools.fun</code>, which returns candidate species and a confidence score.</li>
+    <li><strong>Photo identification.</strong> The image you capture or pick is sent to an image-recognition endpoint at <code>objectdetector.aitools.fun</code>, which returns candidate species and a confidence score. This endpoint is currently reached over plain HTTP, so the upload is not encrypted in transit.</li>
     <li><strong>Sound identification.</strong> The recording you make — up to two minutes — is sent to the BirdNET analysis service operated by the Cornell Lab of Ornithology at <code>birdnet.cornell.edu</code>, which returns the species it hears. BirdNET's own handling of submitted audio is governed by Cornell's terms and privacy notice.</li>
   </ul>
   <p>Only the media you explicitly submit for an identification is uploaded, at the moment you tap to identify. Your photo library is not scanned, the microphone is not opened outside a recording you started, and no identification request carries your name or a persistent identifier for you. Reference imagery and species data shown in the field guide are fetched from the Cornell Lab's public media servers.</p>
   <p>If you would rather not upload anything, simply do not use the photo and sound identification features — the rest of the app, including the guide and your saved collection, works without them.</p>
   <h3>Ordinary network requests</h3>
-  <p>Kuro and Tengu also make requests to Google for ads, crash reporting and purchase verification, and to Google Play when you tap a link to a store page. Those are covered in §7, §8 and §9.</p>
+  <p>Kuro also makes requests to Google for ads; Tengu requests its ads from Unity LevelPlay. Both make requests to Google for crash reporting and purchase verification, and to Google Play when you tap a link to a store page. Those are covered in §7, §8 and §9.</p>
   <p>Shura Kids Piano makes no network requests of its own at all beyond the ad requests its ad component makes.</p>
   <p>Shu Sketch has no ads, no purchases and no account. Its only network traffic is Firebase Analytics and Crashlytics (§8). Your drawings, the photos you import and the time-lapse videos you record are never uploaded by the app; they leave the device only when you export or share them yourself, to the place you choose.</p>
 
@@ -153,8 +153,10 @@
 
   <h2 id="ads" class="reveal"><span class="num">07</span> Advertising</h2>
   <p>Shu Sketch shows no ads at all. The free versions of our other apps show ads through <strong>Google AdMob</strong>. AdMob is an independent controller for the data it collects, under the <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Privacy &amp; Terms</a>. To serve and measure an ad, AdMob may process technical information such as your device model, operating system version, coarse region derived from your IP address, and — outside our kids' app — the resettable Android advertising ID.</p>
+  <h3>Tengu: Unity LevelPlay</h3>
+  <p>Tengu shows its ads through <strong>Unity LevelPlay</strong>, which serves them from <strong>ironSource Ads</strong> and <strong>Unity Ads</strong>. Each is an independent controller for the data it collects, under the <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a> (which covers ironSource). To serve, measure and protect against fraud, they may process your device model, operating system version, language, network type, coarse region derived from your IP address, your interactions with the ads, diagnostic data and the resettable Android advertising ID and app set ID. Tengu has no consent form: when your device's time zone is in Europe, the app tells LevelPlay that consent was not given, so you receive only non-personalised ads. You can reset or delete the advertising ID, or opt out of personalised ads, in your device's Android settings.</p>
   <h3>Consent in the EEA, the UK and Switzerland</h3>
-  <p>Where the law requires it, the first launch shows a Google-certified consent form (the User Messaging Platform) before any personalised ad loads. Choosing to refuse personalised ads does not lock you out of anything: the app still works and shows non-personalised ads instead. You can reopen that choice at any time from the app's Settings screen.</p>
+  <p>In our AdMob apps, where the law requires it, the first launch shows a Google-certified consent form (the User Messaging Platform) before any personalised ad loads. Choosing to refuse personalised ads does not lock you out of anything: the app still works and shows non-personalised ads instead. You can reopen that choice at any time from the app's Settings screen.</p>
   <h3>Shura Kids Piano</h3>
   <p>Because this is a Families app, its ad configuration is stricter. The advertising ID permission is explicitly removed from the app at build time, along with the Android Ad Services permissions, so no advertising identifier is available to any ad request. Ad content is capped at the <strong>G (general audiences)</strong> rating, and requests are tagged as directed to children, which disables personalised advertising and remarketing for them.</p>
   <h3>Removing ads</h3>
