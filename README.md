@@ -35,6 +35,7 @@ we publish**, so each Play Store listing can point at one stable URL.
 | Shura Film: 35mm Film Camera | `com.shurastudios.shurafilm` | `shurafilm-privacy.html` |
 | Hikari: 35mm Film Camera | `com.shurastudios.hikari` | `hikari-privacy.html` |
 | ShuraPS2 | `com.shura.emulator.ps2` | `shuraps2-privacy.html` |
+| ShuraGBA (in testing, not on the home page yet) | `com.shura.emulator.gba` | `shuragba-privacy.html` |
 
 When a new app ships, add a card to `index.html` (icon in `assets/app-<slug>.png`), a footer link,
 a chip and a §1 entry in `terms.html`, and either name it in `privacy.html` or give it its own policy.
